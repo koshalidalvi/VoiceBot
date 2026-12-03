@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5c842">
+  <title>Pip — Duck Voice Buddy</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">P!</div>
+      <div>
+        <p class="eyebrow">UNOFFICIAL FAN-MADE VOICE BOT</p>
+        <h1>Pip the Duck</h1>
+      </div>
+      <span class="pill">QUACK MODE</span>
+    </header>
+
+    <section class="hero">
+      <div class="duck-stage" aria-label="Original cartoon duck illustration">
+        <div class="sunburst"></div>
+        <svg class="duck" viewBox="0 0 300 270" role="img" aria-label="Pip, a cheerful yellow cartoon duck with an orange beak">
+          <ellipse cx="150" cy="235" rx="94" ry="13" fill="#d8ad37" opacity=".35"/>
+          <path d="M73 180 C49 153 54 112 79 87 C91 48 131 27 171 41 C214 55 234 97 220 140 C211 168 187 190 157 197 C123 205 93 198 73 180Z" fill="#ffd94d" stroke="#252525" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M84 149 C54 137 39 155 47 176 C55 197 80 198 104 180" fill="#f5c842" stroke="#252525" stroke-width="7" stroke-linecap="round"/>
+          <path d="M194 153 C222 141 245 154 240 176 C235 197 210 199 188 180" fill="#f5c842" stroke="#252525" stroke-width="7" stroke-linecap="round"/>
+          <ellipse cx="126" cy="103" rx="12" ry="17" fill="#252525"/>
+          <ellipse cx="178" cy="103" rx="12" ry="17" fill="#252525"/>
+          <circle cx="130" cy="97" r="4" fill="white"/><circle cx="182" cy="97" r="4" fill="white"/>
+          <path d="M111 75 Q126 64 139 74 M163 74 Q180 63 194 76" fill="none" stroke="#252525" stroke-width="6" stroke-linecap="round"/>
+          <path d="M137 122 Q151 112 166 122 Q184 134 166 146 Q150 154 133 143 Q120 133 137 122Z" fill="#f18a27" stroke="#252525" stroke-width="6" stroke-linejoin="round"/>
+          <path d="M146 129 Q154 133 165 129" fill="none" stroke="#9d4d17" stroke-width="3" stroke-linecap="round"/>
+          <path d="M119 191 L112 218 M178 191 L187 218" stroke="#252525" stroke-width="7" stroke-linecap="round"/>
+          <path d="M95 220 Q111 211 126 221 M174 221 Q190 211 207 220" fill="none" stroke="#f18a27" stroke-width="10" stroke-linecap="round"/>
+          <path d="M105 36 Q92 20 103 11 M192 38 Q205 20 195 10" stroke="#252525" stroke-width="5" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✦</span>
+      </div>
+      <div class="intro">
+        <p class="eyebrow">YOUR SLIGHTLY IMPATIENT SIDEKICK</p>
+        <h2>Well? <em>Let’s talk!</em></h2>
+        <p>I’m Pip. I’ve got big opinions, tiny patience, and a surprisingly kind heart. Go on — say something!</p>
+        <div class="status" id="status" role="status" aria-live="polite"><span class="status-dot"></span><span id="statusText">Checking your browser…</span></div>
+      </div>
+    </section>
+
+    <section class="conversation" aria-label="Conversation">
+      <div class="section-heading"><h2>The chatterbox</h2><button id="resetBtn" class="text-button" type="button">Reset chat ↺</button></div>
+      <div id="transcript" class="transcript" aria-live="polite">
+        <article class="bubble duck-bubble"><span class="speaker">PIP</span><p>Quack hello! Tap the microphone and tell me what’s on your mind. Try not to bore me. Kidding. Mostly.</p></article>
+      </div>
+      <div class="composer">
+        <button id="recordBtn" class="record-button" type="button" aria-label="Start voice input">
+          <span class="mic-icon">🎙</span><span id="recordLabel">Talk to Pip</span>
+        </button>
+        <div class="text-entry">
+          <label class="sr-only" for="messageInput">Type a message</label>
+          <input id="messageInput" maxlength="2000" placeholder="Or type a message…" autocomplete="off">
+          <button id="sendBtn" class="send-button" type="button" aria-label="Send message">➜</button>
+        </div>
+      </div>
+      <p class="hint" id="hint">Voice recognition availability depends on your browser. Typing always works.</p>
+    </section>
+
+    <footer>
+      <span>Made for fun, not affiliated with any studio.</span>
+      <span>Input → Think → Quack</span>
+    </footer>
+  </main>
+</body>
+</html>

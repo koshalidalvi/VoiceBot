@@ -1,0 +1,20 @@
+{
+  "name": "duck-voice-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fan-made cartoon duck voice bot using browser speech and a server-side OpenAI API call.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "openai": "^6.15.0"
+  }
+}
